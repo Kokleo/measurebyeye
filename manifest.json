@@ -1,0 +1,89 @@
+{
+  "totalStages": 1023,
+  "levels": {
+    "1": {
+      "count": 10,
+      "smallSafePct": 91,
+      "sampleSafePct": 100,
+      "startStage": 1
+    },
+    "2": {
+      "count": 45,
+      "smallSafePct": 92,
+      "sampleSafePct": 90,
+      "startStage": 11
+    },
+    "3": {
+      "count": 120,
+      "smallSafePct": 93,
+      "sampleSafePct": 80,
+      "startStage": 56
+    },
+    "4": {
+      "count": 210,
+      "smallSafePct": 94,
+      "sampleSafePct": 70,
+      "startStage": 176
+    },
+    "5": {
+      "count": 252,
+      "smallSafePct": 95,
+      "sampleSafePct": 60,
+      "startStage": 386
+    },
+    "6": {
+      "count": 210,
+      "smallSafePct": 96,
+      "sampleSafePct": 50,
+      "startStage": 638
+    },
+    "7": {
+      "count": 120,
+      "smallSafePct": 97,
+      "sampleSafePct": 40,
+      "startStage": 848
+    },
+    "8": {
+      "count": 45,
+      "smallSafePct": 98,
+      "sampleSafePct": 30,
+      "startStage": 968
+    },
+    "9": {
+      "count": 10,
+      "smallSafePct": 99,
+      "sampleSafePct": 20,
+      "startStage": 1013
+    },
+    "10": {
+      "count": 1,
+      "smallSafePct": 100,
+      "sampleSafePct": 10,
+      "startStage": 1023
+    }
+  },
+  "flasksEn": [
+    "Triangle",
+    "Square",
+    "Rectangle",
+    "Pentagon",
+    "Hexagon",
+    "Trapezoid",
+    "Semicircle",
+    "Circle",
+    "Double Circle",
+    "Oval"
+  ],
+  "flasksVi": [
+    "Tam giác",
+    "Vuông",
+    "Chữ nhật",
+    "Ngũ giác",
+    "Lục giác",
+    "Hình thang",
+    "Bán nguyệt",
+    "Tròn",
+    "Tròn 2 tầng",
+    "Oval"
+  ]
+}
